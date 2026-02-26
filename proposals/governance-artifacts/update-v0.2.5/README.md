@@ -39,7 +39,7 @@ Additionally, the version `v3.0.11-blackwell` is introduced for Blackwell GPUs (
 The PR introduces 3 contracts:
 - [liquidity pool](https://github.com/gonka-ai/gonka/tree/upgrade-v0.2.5/inference-chain/contracts/liquidity-pool/)
 - [wrapped token](https://github.com/gonka-ai/gonka/tree/upgrade-v0.2.5/inference-chain/contracts/wrapped-token/)
-- [Ethereum contract](https://github.com/gonka-ai/gonka/blob/upgrade-v0.2.5/proposals/ethereum-bridge-contact/BridgeContract.sol)
+- [Ethereum contract](https://github.com/gonka-ai/gonka/blob/main/proposals/implemented/ethereum-bridge-contact/contracts/BridgeContract.sol)
 
 All contracts might be proposed for voter approval via separate proposals.
 
@@ -89,7 +89,7 @@ Commit: [101062297948f9a9574266adaf6439500502d6ba](https://github.com/gonka-ai/g
 This commit fixes the procedure for removing invalid and unavailable hosts from the EpochGroup.   
 It also introduces a mechanism for continuously excluding inactive participants using SPRT.
 
-Details: [here](https://github.com/gonka-ai/gonka/blob/upgrade-v0.2.5/proposals/invalid-participant-exclusion/README.md)
+Details: [here](https://github.com/gonka-ai/gonka/blob/main/proposals/implemented/invalid-participant-exclusion/README.md)
 
 ---
 
@@ -99,7 +99,7 @@ Commit: [e9dbf137b0fbb050c724877b4b607da88ab1dc64](https://github.com/gonka-ai/g
 
 This commit introduces Random Confirmation PoC - a new layer to verify inference-serving nodes maintain computational capacity during the whole epoch.
 
-Details: [here](https://github.com/gonka-ai/gonka/blob/upgrade-v0.2.5/proposals/random-poc/README.md)
+Details: [here](https://github.com/gonka-ai/gonka/blob/main/proposals/implemented/random-poc/README.md)
 
 ---
 

@@ -6,7 +6,7 @@ The initial version [model_assignment.go](https://github.com/gonka-ai/gonka/blob
 ## Problem 
 
 After significant chain growth, there is not enough inference at the moment to utilize 50% of compute during the inference phase, so many MLNodes stay unverified.
-To raise security (together with confirmation PoC from `proposals/random-poc`), this branch allocates `POC_SLOT=true` by model weight percentages instead of per-participant halves, and samples participants who served in the previous epoch.
+To raise security (together with confirmation PoC from [proposals/implemented/random-poc](https://github.com/gonka-ai/gonka/blob/main/proposals/implemented/random-poc/README.md)), this branch allocates `POC_SLOT=true` by model weight percentages instead of per-participant halves, and samples participants who served in the previous epoch.
 
 New `POC_SLOT=true` allocation (10% target, configured by government):
 

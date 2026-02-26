@@ -1,5 +1,7 @@
 # Transfer Restrictions V1: Native Coin Transfer Restrictions - Task Plan
 
+**Implementation:** The x/restrictions module and SendRestriction are implemented (all sections completed). Code: [inference-chain/x/restrictions](https://github.com/gonka-ai/gonka/tree/main/inference-chain/x/restrictions). Proposals index: [proposals/README.md](../README.md).
+
 ## Prerequisite Reading
 
 Before starting implementation, please read the following documents to understand the full context of the changes:

@@ -1,5 +1,9 @@
 INTRODUCTION
-This document is our worksheet for MLNode proposal implementation. That part of documentation contains only task, their statuses and details.
+This document is our worksheet for **limits** (request bandwidth limitations) proposal implementation.
+
+**Implementation status:** Bandwidth limiter and weight-based allocation are implemented (see [DONE] tasks below). Related chain/API changes in v0.2.4: [governance-artifacts/update-v0.2.4](https://github.com/gonka-ai/gonka/blob/main/proposals/governance-artifacts/update-v0.2.4/README.md), [PR #358](https://github.com/gonka-ai/gonka/pull/358), [PR #385](https://github.com/gonka-ai/gonka/pull/385). Index: [proposals/README.md](../README.md).
+
+That part of documentation contains only tasks, their statuses and details.
 
 NEVER delete this introduction
 

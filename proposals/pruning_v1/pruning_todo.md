@@ -1,5 +1,10 @@
 # Pruning Implementation Plan
 
+**Implementation reference:** Pruning (scalable per-block pruning, generic Pruner) was shipped in **v0.2.4**.  
+- [PR #358](https://github.com/gonka-ai/gonka/pull/358) (commits: [1bbda08](https://github.com/gonka-ai/gonka/commit/1bbda08851a69f07b99efc5f6a7aa35d49171914), [f190ba5](https://github.com/gonka-ai/gonka/commit/f190ba597c819c213d291708a164e6a18f7fb15f))  
+- [governance-artifacts/update-v0.2.4/README.md](../governance-artifacts/update-v0.2.4/README.md) — "Pruning Improvements"  
+- Upgrade handler (pruning defaults): [inference-chain/app/upgrades/v0_2_4/upgrades.go](https://github.com/gonka-ai/gonka/blob/main/inference-chain/app/upgrades/v0_2_4/upgrades.go)
+
 This document outlines a step-by-step approach to implementing the pruning system for the Gonka blockchain as described in the pruning design document. Each step is designed to be complete and includes testing requirements to ensure the implementation is robust and reliable.
 
 **Important Notes:**

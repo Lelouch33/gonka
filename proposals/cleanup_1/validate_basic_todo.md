@@ -1,5 +1,7 @@
 ### validate_basic_todo.md — End-to-end plan and per-message checklist
 
+Proposals index: [proposals/README.md](../README.md).
+
 This document turns proposals/cleanup_1/validate_basic.md into an actionable, deterministic implementation plan for adding rigorous ValidateBasic across the entire inference-chain. It lists every tx message in all modules, shows exactly where it is defined and handled, and provides step-by-step checklists for implementation and testing.
 
 ---

@@ -36,6 +36,8 @@ NEVER RUN MANY TESTERMINT TESTS AT ONCE
 Current implementation plan is in `proposals/keys/flow.md`
 High-level overview is in `proposals/keys/README.md`
 
+Proposals and upgrade index (including PR links): [proposals/README.md](../README.md).
+
 **Focus Areas:**
 - Implement v0: Account Key + ML Operational Key separation
 - Ignore Worker Key (legacy, not used)

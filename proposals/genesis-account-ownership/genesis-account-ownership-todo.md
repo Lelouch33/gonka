@@ -1,5 +1,7 @@
 # Genesis Account Ownership Transfer System - Task Plan
 
+Proposals and upgrade index (PR links): [proposals/README.md](../README.md).
+
 ## Prerequisite Reading
 
 Before starting implementation, please read the following documents to understand the full context of the changes:
